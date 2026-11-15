@@ -1,0 +1,1 @@
+A lot of effort has been put into RaidsRewritten to make it look as real as possible, which can give off some wrong impressions of how things are working under the hood. This wiki will contain in-depth technical explanations of exactly how this plugin works to bring some transparency to inner workings of this plugin.
