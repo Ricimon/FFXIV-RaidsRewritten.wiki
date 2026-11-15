@@ -1,1 +1,5 @@
-A lot of effort has been put into RaidsRewritten to make it look as real as possible, which can give off some wrong impressions of how things are working under the hood. This wiki will contain in-depth technical explanations of exactly how this plugin works to bring some transparency to inner workings of this plugin.
+A lot of effort has been put into RaidsRewritten to make it look as real as possible, which can give off some wrong impressions of how things are working under the hood. This wiki will contain in-depth technical explanations of exactly how this plugin works to bring some transparency to inner workings of this plugin. Use the bar on the right to navigate to how different parts of the plugin are constructed.
+
+Ultimately, I understand it's ironic that a lot of FFXIV-interfacing code was taken from plugins associated with cheating and botting, but my philosophy with RaidsRewritten is to never let the game client send anything to the official Square Enix servers that could make it appear like the player is cheating. From the official server's perspective, it will just look like your character is schizo as hell.
+
+*full wiki under construction*
